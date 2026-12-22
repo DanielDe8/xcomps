@@ -36,6 +36,7 @@
             if (fileRes.status != 200) {
                 console.log(fileRes)
                 alert(`Failed to fetch ${label} file: ${fileRes.status} (Try restarting the app)`)
+                return
             }
         }
 
